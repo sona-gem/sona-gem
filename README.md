@@ -2,9 +2,9 @@
 
 <img src="constellation.svg" alt="A star map of my GitHub projects. My own projects form the constellation Orion, ringed stars are projects I have contributed to, and an orbiting dot marks a quantum project." width="100%">
 
-I'm a CS student at IIIT Kottayam (2024 to 2028). I build machine learning projects and web apps, and lately most of my time goes into computer vision and quantum computing. I like following a project all the way from training the model to having it running somewhere people can use it.
+I'm a CS student at IIIT Kottayam (2024 to 2028). I build machine learning projects and web apps. I like following a project all the way from training the model to having it running somewhere people can use it.
 
-Outside of code I paint and read. I'm also a core member of GDG On Campus at IIIT Kottayam and a GSSoC 2026 contributor.
+Outside of code I paint and read. I'm also a member of GDG On Campus at IIIT Kottayam and a GSSoC 2026 contributor.
 
 ## Things I've built
 
@@ -20,9 +20,6 @@ A quantum-inspired take on checkers, built with my team for a quantum computing 
 **LogFlow**
 A Kafka-based distributed log processing system, built with a team for a software architecture course.
 
-**[Paylytics](https://github.com/sona-gem/salary-prediction)**
-A salary predictor that compares four regression algorithms, deployed on Streamlit.
-
 ## Open source
 
 I've had pull requests merged in several quantum projects: Qiskit, qulacs, QuTiP and Deltakit. Through GSSoC 2026 I've also had PRs merged in DailyForge and Brownie Bliss.
@@ -36,4 +33,11 @@ I've had pull requests merged in several quantum projects: Qiskit, qulacs, QuTiP
 
 ## Get in touch
 
-[LinkedIn](https://www.linkedin.com/in/sona-jomon-840367340) · [Email](mailto:sonajomon103@gmail.com)
+<p>
+  <a href="https://www.linkedin.com/in/sona-jomon-840367340">
+    <img src="https://img.shields.io/badge/LinkedIn-Sona%20Jomon-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:sonajomon103@gmail.com">
+    <img src="https://img.shields.io/badge/Email-sonajomon103%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
